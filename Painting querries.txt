@@ -1,0 +1,23 @@
+Q1 – Paintings not displayed in any museum.
+Q2 – Museums with no paintings.
+Q3 – Paintings whose asking price > regular price.
+Q4 – Paintings on ≥ 50 % discount.
+Q5 – Most expensive canvas size.
+Q6 – Remove duplicates (run once).
+Ans https://www.kaggle.com/code/shubhamwkg/paintings-case-study-sqlite#%E2%9D%93-Q6-%E2%80%93-Remove-duplicates-(run-once)
+Q7 – Museums with invalid city (starts with digit).
+Q8 – Remove duplicate in museum_hours (run once).
+Q9 – Top 10 painting subjects.
+Q10 – Museums open on both Sunday and Monday.
+Q11 – Museums open every single day.
+Q12 – Top 5 most popular museums.
+Q13 – Top 5 most popular artists.
+Q14 – 3 least popular canvas sizes.
+Q15 – Museum open longest in a single day.
+Q16 – Museum with most paintings of the most popular style.
+Q17 – Artists displayed in multiple countries.
+Q18 – City & country with most museums.
+Q19 – Most & least expensive painting details.
+Q20 – Country with 5th highest painting count.
+Q21 – 3 most & 3 least popular painting styles.
+Q22 – Artist with most Portraits outside USA.
